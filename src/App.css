@@ -710,7 +710,7 @@ button:focus-visible {
 .project-preview {
   position: relative;
   display: grid;
-  height: 206px;
+  height: 260px;
   place-items: center;
   overflow: hidden;
   background: #e9f2fb;
@@ -1560,7 +1560,7 @@ button:focus-visible {
   }
 
   .project-preview {
-    height: 220px;
+    height: 240px;
   }
 
   .project-description {
