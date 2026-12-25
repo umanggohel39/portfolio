@@ -168,19 +168,9 @@ function App() {
             <div className="project-grid">
               {portfolio.projects.map((project, index) => (
                 <article className="project-card" key={project.name} data-reveal style={{ '--reveal-delay': `${index * 100}ms` }}>
-                  <div className={`project-preview ${project.previewClass}`} aria-hidden="true">
-                    <div className="preview-window">
-                      <div className="preview-bar"><span /><span /><span /><i>{project.previewLabel}</i></div>
-                      <div className="preview-content">
-                        <div className="preview-sidebar"><b /><b /><b /><b /></div>
-                        <div className="preview-main">
-                          <span className="preview-title" />
-                          <span className="preview-subtitle" />
-                          <div className="preview-panels"><i /><i /><i /></div>
-                          <span className="preview-table" /><span className="preview-table short" />
-                        </div>
-                      </div>
-                    </div>
+                  <div className="project-preview">
+                    <img className="project-image" src={project.image} alt={project.imageAlt} loading="lazy" />
+                    <span className="project-image-badge">Illustrative photo</span>
                     <span className="project-number">0{index + 1}</span>
                   </div>
                   <div className="project-info">
