@@ -93,10 +93,7 @@ function App() {
                         <span className="portrait-initials">{portfolio.initials}</span>
                       </div>
                     )}
-                    <div className="portrait-label"><span className="status-dot" /> Ahmedabad, India</div>
                   </div>
-                  <div className="floating-note note-code"><span>&lt;/&gt;</span> React.js</div>
-                  <div className="floating-note note-focus"><span className="note-icon">{icon('lightning-charge-fill')}</span><span>Curious by nature<br /><strong>Focused on the details</strong></span></div>
                   <span className="art-index">01 / 04</span>
                 </div>
               </div>
