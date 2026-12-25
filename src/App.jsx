@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { portfolio } from './data/portfolioData'
-import './App.css'
+import './Portfolio.css'
 
 const icon = (name) => <i className={`bi bi-${name}`} aria-hidden="true" />
 const currentYear = new Date().getFullYear()
@@ -83,19 +83,6 @@ function App() {
               <div className="hero-title-row">
                 <h1>Building thoughtful</h1>
                 <p className="hero-heading-extension">digital experiences.</p>
-                <div className="hero-art">
-                  <div className="art-grid" aria-hidden="true" />
-                  <div className="portrait-frame">
-                    {portfolio.profileImage ? (
-                      <img className="profile-image" src={portfolio.profileImage} alt={`Portrait of ${portfolio.name}`} />
-                    ) : (
-                      <div className="portrait-placeholder" role="img" aria-label={`Profile photo placeholder for ${portfolio.name}`}>
-                        <span className="portrait-initials">{portfolio.initials}</span>
-                      </div>
-                    )}
-                  </div>
-                  <span className="art-index">01 / 04</span>
-                </div>
               </div>
               <p className="hero-role">{portfolio.role}</p>
               <p className="hero-description">{portfolio.summary}</p>
@@ -104,7 +91,19 @@ function App() {
                 <a className="button button-outline" href="#projects">Explore projects {icon('arrow-down')}</a>
               </div>
             </div>
-
+            <div className="hero-art" data-reveal>
+              <div className="art-grid" aria-hidden="true" />
+              <div className="portrait-frame">
+                {portfolio.profileImage ? (
+                  <img className="profile-image" src={portfolio.profileImage} alt={`Portrait of ${portfolio.name}`} />
+                ) : (
+                  <div className="portrait-placeholder" role="img" aria-label={`Profile photo placeholder for ${portfolio.name}`}>
+                    <span className="portrait-initials">{portfolio.initials}</span>
+                  </div>
+                )}
+              </div>
+              <span className="art-index">01 / 04</span>
+            </div>
           </div>
           <div className="container page-container hero-footer">
             <span>Based in {portfolio.location}</span>
