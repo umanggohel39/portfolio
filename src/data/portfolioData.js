@@ -60,7 +60,7 @@ export const portfolio = {
       name: 'Personal Portfolio Website',
       category: 'Frontend website',
       description: 'Designed and developed a fully responsive portfolio website showcasing projects, skills, and contact information, with smooth-scroll animations and a mobile-friendly layout.',
-      technologies: ['HTML', 'CSS', 'JavaScript'],
+      technologies: ['React.js', 'Bootstrap 5', 'HTML', 'CSS', 'JavaScript'],
       previewClass: 'preview-portfolio',
       previewLabel: 'portfolio / home',
       demoUrl: '',

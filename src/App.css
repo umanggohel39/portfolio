@@ -186,6 +186,11 @@ button:focus-visible {
   padding-bottom: 48px;
 }
 
+.hero-copy {
+  position: relative;
+  padding-right: calc(38% + 42px);
+}
+
 [data-reveal] {
   opacity: 0;
   transform: translateY(18px);
@@ -229,10 +234,14 @@ button:focus-visible {
 }
 
 .hero-title-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(260px, 0.88fr);
-  align-items: center;
-  gap: 42px;
+  display: block;
+}
+
+.hero-title-row .hero-art {
+  position: absolute;
+  top: 58px;
+  right: 0;
+  width: 38%;
 }
 
 .hero-copy h1 {
@@ -1368,12 +1377,12 @@ button:focus-visible {
     min-height: 540px;
   }
 
-  .hero-title-row {
-    grid-template-columns: minmax(0, 1.1fr) minmax(230px, 0.9fr);
-    gap: 25px;
+  .hero-copy {
+    padding-right: calc(38% + 25px);
   }
 
   .hero-art {
+    width: 38%;
     min-height: 365px;
   }
 
@@ -1418,10 +1427,22 @@ button:focus-visible {
     padding-bottom: 18px;
   }
 
+  .hero-copy {
+    padding-right: 0;
+  }
+
   .hero-title-row {
+    display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(120px, 0.7fr);
     align-items: center;
     gap: 10px;
+  }
+
+  .hero-title-row .hero-art {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 100%;
   }
 
   .hero-copy h1 {
