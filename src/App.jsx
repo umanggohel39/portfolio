@@ -81,8 +81,9 @@ function App() {
               <p className="eyebrow"><span className="status-dot" /> MERN stack · frontend development</p>
               <p className="hero-intro">Hello, I&apos;m {portfolio.name}</p>
               <div className="hero-title-row">
-                <h1>Building thoughtful<br /><span>digital experiences.</span></h1>
-                <div className="hero-art" data-reveal>
+                <h1>Building thoughtful</h1>
+                <p className="hero-heading-extension">digital experiences.</p>
+                <div className="hero-art">
                   <div className="art-grid" aria-hidden="true" />
                   <div className="portrait-frame">
                     {portfolio.profileImage ? (
